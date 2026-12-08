@@ -16,7 +16,7 @@ public interface OOIItemStack {
     void ooi$replace(ItemConversionTarget target, Item targetItem);
 
     void ooi$inheritReplacementState(Item originalItem, int originalMeta, Item currentItem,
-        IRegistryDelegate<Item> currentDelegate, int currentMeta);
+        IRegistryDelegate<Item> currentDelegate, int currentMeta, Item replacementItem, int replacementMeta);
 
     boolean ooi$isBeReplaced();
 
